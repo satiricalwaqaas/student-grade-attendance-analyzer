@@ -122,6 +122,6 @@ The `reports/` and `charts/` folders are included in the repository; generated o
 
 ## Author
 
-**Your Name**
+Sayed Mohammad Waqaas
 
 A learning project built to practice Python, Pandas, CSV data handling, and data visualization.
