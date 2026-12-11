@@ -1,0 +1,25 @@
+student_id,name,subject,marks,max_marks,classes_attended,total_classes
+S001,Aarav Sharma,Python,92,100,92,100
+S001,Aarav Sharma,Mathematics,95,100,92,100
+S001,Aarav Sharma,Electronics,88,100,92,100
+S002,Meera Khan,Python,78,100,84,100
+S002,Meera Khan,Mathematics,82,100,84,100
+S002,Meera Khan,Electronics,75,100,84,100
+S003,Rohan Verma,Python,56,100,68,100
+S003,Rohan Verma,Mathematics,61,100,68,100
+S003,Rohan Verma,Electronics,59,100,68,100
+S004,Ananya Singh,Python,88,100,96,100
+S004,Ananya Singh,Mathematics,91,100,96,100
+S004,Ananya Singh,Electronics,94,100,96,100
+S005,Kabir Ali,Python,43,100,72,100
+S005,Kabir Ali,Mathematics,51,100,72,100
+S005,Kabir Ali,Electronics,47,100,72,100
+S006,Isha Gupta,Python,67,100,89,100
+S006,Isha Gupta,Mathematics,73,100,89,100
+S006,Isha Gupta,Electronics,70,100,89,100
+S007,Dev Patel,Python,35,100,61,100
+S007,Dev Patel,Mathematics,42,100,61,100
+S007,Dev Patel,Electronics,39,100,61,100
+S008,Sara Khan,Python,81,100,78,100
+S008,Sara Khan,Mathematics,86,100,78,100
+S008,Sara Khan,Electronics,83,100,78,100
